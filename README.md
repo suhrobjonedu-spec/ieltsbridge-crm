@@ -1,5 +1,7 @@
 # IELTSBridge CRM
 
+> **About this repository.** This is a public demo of the CRM I developed at HARDWORK Learning Center (2024.10–2025.08). The original system stayed with the center; this version was rebuilt and published in 2026.08 with demo data (400 students, 250 leads).
+
 O'quv markaz boshqaruv tizimi: lidlar, o'quvchilar, guruhlar, dars jurnali,
 davomat, to'lovlar. Ma'lumotlar Supabase (PostgreSQL) da; oltala darslik
 kontenti (84 mavzu, 252 dars, 1536 so'z, 645 material, 432 uy vazifasi)
